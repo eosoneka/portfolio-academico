@@ -8,7 +8,7 @@ Estudo Ciência da Computação no CEUNSP, em Salto (SP), e busco meu primeiro e
 
 | Projeto | O que dá para conferir |
 | --- | --- |
-| [ASTRA](https://github.com/Miguelns19/Astra) | Site de astronomia desenvolvido em equipe. A página inicial organiza Terra e Marte em cartões e dá acesso à página da Terra. Minha parte envolveu a apresentação dos planetas e os efeitos em CSS. |
+| [ASTRA](https://github.com/Miguelns19/Astra) | **Em desenvolvimento.** Nossa equipe está criando um site de astronomia. A versão atual apresenta Terra e Marte em cartões e dá acesso à página da Terra. Minha contribuição inclui a apresentação dos planetas e os efeitos em CSS. |
 | [Contador de entradas em C](projetos/contador.c) | Exercício de lógica feito no Dev-C++. Conta inteiros positivos ou negativos e encerra ao ler zero. Uma entrada inválida produz uma mensagem de erro. |
 | [Catálogo de produtos em SQLite](projetos/produtos.sql) | Exemplo adaptado de uma atividade em dupla sobre bancos relacionais. Cria uma tabela, insere dados fictícios e consulta os dois produtos de maior preço. |
 
