@@ -2,7 +2,7 @@
 
 Estudo Ciência da Computação no CEUNSP, em Salto (SP), e busco meu primeiro estágio em TI. Este portfólio reúne três trabalhos da graduação e mostra como uso HTML, CSS, C e SQL.
 
-[Abrir o portfólio em PDF](Portfolio_Wesley_Miguel.pdf) · [LinkedIn](https://www.linkedin.com/in/wesley-miguel-2812581b9/)
+[Visitar o portfólio](https://eosoneka.github.io/portfolio-academico/) · [Abrir em PDF](Portfolio_Wesley_Miguel.pdf) · [LinkedIn](https://www.linkedin.com/in/wesley-miguel-2812581b9/)
 
 ## Projetos
 
