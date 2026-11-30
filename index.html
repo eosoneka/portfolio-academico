@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="Portfólio de Wesley Miguel Galvão Siqueira, estudante de Ciência da Computação no CEUNSP. Projetos de astronomia na web, lógica em C e consultas em SQLite.">
+  <title>Wesley Miguel · Portfólio acadêmico</title>
+  <link rel="stylesheet" href="assets/estilo.css">
+  <script src="assets/contador.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo container">
+    <a class="marca" href="#inicio" aria-label="Wesley Miguel, início"><span class="monograma" aria-hidden="true">wm</span><span>Wesley Miguel</span></a>
+    <nav aria-label="Navegação principal"><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
+  </header>
+  <main id="conteudo">
+    <div class="abertura container">
+      <section class="intro" aria-labelledby="nome">
+        <p class="rotulo"><span class="traco" aria-hidden="true"></span>Portfólio acadêmico</p>
+        <h1 id="nome">Wesley Miguel<br><em>Galvão Siqueira</em></h1>
+        <p class="bio">Estudo Ciência da Computação no CEUNSP e busco meu primeiro estágio em TI. Gosto de criar interfaces e entender o que acontece por trás delas, do código às consultas no banco de dados.</p>
+        <div class="acoes"><a class="botao" href="#projetos">Ver meus projetos</a><a class="texto-link" href="https://www.linkedin.com/in/wesley-miguel-2812581b9/">LinkedIn</a></div>
+      </section>
+      <a class="capa-astra" href="#astra" aria-label="Conhecer o ASTRA, projeto de astronomia em equipe">
+        <span class="mira m1" aria-hidden="true"></span><span class="mira m2" aria-hidden="true"></span>
+        <span class="orbita o1" aria-hidden="true"></span><span class="orbita o2" aria-hidden="true"></span>
+        <img src="assets/globo.webp" width="680" height="680" alt="" class="globo">
+        <span class="capa-texto"><span class="capa-linha">Projeto em equipe</span><strong>ASTRA</strong><span>Astronomia na web</span></span>
+      </a>
+    </div>
+
+    <section id="projetos" class="projetos container" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos selecionados<span class="ponto">.</span></h2>
+      <article id="astra" class="astra-detalhe">
+        <div><p class="rotulo">Desenvolvimento web</p><h3>ASTRA</h3><p class="tipo">HTML · CSS · Trabalho em equipe</p></div>
+        <div><p>Como apresentar o Sistema Solar para quem está começando a explorá-lo? No ASTRA, nossa equipe criou uma página com cartões de Terra e Marte. O cartão da Terra leva a uma página dedicada ao planeta.</p>
+        <p>Trabalhei na apresentação dos planetas e nos efeitos em CSS. Ajustar a rotação e o destaque das imagens me ajudou a entender como o movimento responde ao cursor.</p>
+        <a class="texto-link" href="https://github.com/Miguelns19/Astra">Ver o repositório da equipe</a></div>
+      </article>
+      <div class="grade-projetos">
+        <article class="estudo">
+          <p class="rotulo">Lógica de programação</p><h3>Quando o zero encerra a contagem</h3>
+          <p>Um exercício em C me ajudou a entender onde colocar o contador dentro de um <code>while</code>. O programa lê inteiros, soma uma entrada por número e encerra ao receber zero. Essa ordem faz diferença no resultado.</p>
+          <div class="amostra terminal">
+            <form id="teste-c">
+              <label for="entradas">Simular o contador</label>
+              <small id="dica-c">Separe os números por espaços. Use 0 para encerrar.</small>
+              <div class="campo"><input id="entradas" name="entradas" value="8 -3 0" maxlength="160" aria-describedby="dica-c" spellcheck="false" autocomplete="off"><button type="submit">Executar</button></div>
+              <output id="saida" for="entradas" aria-live="polite">Foram digitados 2 números.</output>
+            </form>
+            <noscript>O exemplo 8, −3 e 0 contabiliza duas entradas. Ative o JavaScript para mudar os números.</noscript>
+          </div>
+          <a class="texto-link" href="projetos/contador.c" download>Baixar o exercício em C</a>
+        </article>
+        <article class="estudo">
+          <p class="rotulo">Modelagem de dados</p><h3>Os dois produtos mais caros</h3>
+          <p>Em dupla, comparamos como MySQL, PostgreSQL e SQLite criam e consultam uma tabela de produtos. Neste exemplo adaptado para SQLite, ordeno o preço em centavos e uso <code>LIMIT 2</code> para devolver só as duas primeiras linhas.</p>
+          <div class="amostra resultado">
+            <table><caption>Resultado da consulta</caption><thead><tr><th scope="col">Produto</th><th scope="col">Preço</th></tr></thead><tbody>
+              <tr><td>Monitor de 24 polegadas</td><td>R$ 899,00</td></tr><tr><td>Teclado mecânico</td><td>R$ 349,90</td></tr>
+            </tbody></table>
+          </div>
+          <a class="texto-link" href="projetos/produtos.sql" download>Baixar o exemplo em SQL</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="formacao" class="formacao container" aria-labelledby="titulo-formacao">
+      <div><h2 id="titulo-formacao">Formação<span class="ponto">.</span></h2>
+        <p>Antes de entrar na área de TI, trabalhei com atendimento ao público e rotinas administrativas. No hotel, conferia mercadorias, lançava notas fiscais e acompanhava movimentações de estoque. Essa experiência me ajuda a pensar em quem vai usar o sistema.</p></div>
+      <dl class="cursos">
+        <dt>Ciência da Computação</dt><dd>CEUNSP · Bacharelado · Salto, SP<br><span>2026 a 2030 (previsão)</span></dd>
+        <dt>Informática Profissionalizante</dt><dd>ABTEC Cursos Profissionalizantes<br><span>2024 a 2025 · Concluído</span></dd>
+      </dl>
+    </section>
+  </main>
+  <footer id="contato"><div class="rodape container">
+    <div><p class="rotulo">Contato</p><h2>Vamos conversar<span>?</span></h2><p>Estou em Indaiatuba, SP, e busco uma oportunidade de estágio em TI.</p></div>
+    <div class="links-rodape"><a href="https://www.linkedin.com/in/wesley-miguel-2812581b9/">Perfil no LinkedIn</a><a href="https://github.com/eosoneka">Perfil no GitHub</a><a href="Portfolio_Wesley_Miguel.pdf">Portfólio em PDF</a></div>
+  </div></footer>
+</body>
+</html>
